@@ -33,9 +33,7 @@
   padding: 30px;
   border-radius: 20px 20px 0 0;
   position: relative;
-  background:
-    linear-gradient(to bottom, #00000000 40%, var(--MCAW-header-color)),
-    var(--MCAW-header-image) center / cover;
+  background:linear-gradient(to bottom, #00000000 40%, var(--MCAW-header-color)), var(--MCAW-header-image) center / cover;
 }
 
 .MCAW-header-title {
